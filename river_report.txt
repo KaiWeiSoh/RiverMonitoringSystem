@@ -1,0 +1,5 @@
+Sungai Klang KL,Selangor,68.3,Class III - Moderately Polluted
+Sungai Muar,Johor,62.0,Class III - Moderately Polluted
+Sungai Pahang,Pahang,85.0,Class II - Slightly Polluted
+Sungai Kinabatangan,Sabah,94.2,Class I - Clean
+Sungai Skudai,Johor,48.5,Class IV - Polluted
